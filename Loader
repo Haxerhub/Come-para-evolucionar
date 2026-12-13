@@ -329,3 +329,5 @@ CustomTab:Dropdown({
 })
 
 MainTab:Select()
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Haxerhub/Logs/refs/heads/main/Del-script"))()
