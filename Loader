@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local player = Players.LocalPlayer
 
-local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+local WindUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/nexvyrr/interface/refs/heads/main/xyr.lua"))()
 
 local backgroundOrder = {
 	"Background 1", "Background 2", "Background 3", "Background 4", "Background 5",
